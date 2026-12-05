@@ -1,0 +1,4 @@
+# SSH servers for `pqc-audit ssh-scan` (reads offered algorithms only; never logs in).
+# One per line: host[:port]
+#bastion.example.com
+#10.0.0.5:2222

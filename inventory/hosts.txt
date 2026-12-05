@@ -1,0 +1,5 @@
+# Servers for on-host collection (`pqc-audit fleet-collect`, step 1 of `assess`).
+# One SSH host per line; names from ~/.ssh/config work. Needs python3 >= 3.8 on the host.
+# Passwordless sudo gives full coverage; otherwise you are prompted (or it runs unprivileged).
+#web1.example.com
+#admin@10.0.0.20

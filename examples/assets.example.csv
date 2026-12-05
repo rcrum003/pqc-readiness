@@ -1,0 +1,5 @@
+host,aliases,owner,product,criticality,internet_facing,long_term_data,widely_depended,notes
+portal.example.com,203.0.113.10;portal,Infrastructure,F5 BIG-IP 17.1.1 / nginx 1.24,high,yes,yes,yes,client data portal
+vpn.example.com,203.0.113.20,Network,strongSwan 5.9.13,high,yes,yes,yes,site-to-site + remote access
+build01.internal,,Engineering,Jenkins + code-signing HSM,high,no,yes,yes,signs release artifacts
+wifi-controller,,IT,UniFi Network 8.x,medium,no,no,yes,WPA2/WPA3 enterprise - review manually

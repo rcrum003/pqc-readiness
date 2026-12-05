@@ -1,0 +1,6 @@
+# TLS endpoints for `pqc-audit tls-scan` (guidance step 2).
+# One per line: host[:port] [sni=name] [starttls=smtp|imap|pop3|ftp|ldap|postgres|mysql|xmpp]
+# Include SaaS, load balancers, VPN portals and internal-only services you depend on.
+#www.example.com
+#203.0.113.10 sni=portal.example.com
+#mail.example.com:25 starttls=smtp

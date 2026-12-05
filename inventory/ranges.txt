@@ -1,0 +1,5 @@
+# Subnets / IP ranges for `pqc-audit sweep` (finds TLS, SSH and STARTTLS services, then scans them).
+# One per line: CIDR (10.0.0.0/24), short range (10.0.0.1-50) or full range (10.0.0.1-10.0.0.99).
+# Ports default to 22,443; more with: ./pqc-audit assess -p crypto [--nmap]
+# Only list networks you own or are authorized to scan.
+#10.0.0.0/24

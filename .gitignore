@@ -1,0 +1,18 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+*.pyz
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+
+# Assessment output and scan data (contains your hosts, IPs and findings)
+results/
+pqc-report/
+inventory/captures/*
+!inventory/captures/.keep
+inventory/nmap/*
+!inventory/nmap/.keep
